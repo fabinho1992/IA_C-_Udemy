@@ -2,7 +2,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.35906.104
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetAiErudio-VoiceTranscription", "DotNetAiErudio-VoiceTranscription\DotNetAiErudio-VoiceTranscription.csproj", "{0E3387EE-97A9-479E-84E0-D34FC0DF71EB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetAi", "DotNetAiE\DotNetAiErudio-VoiceTranscription.csproj", "{0E3387EE-97A9-479E-84E0-D34FC0DF71EB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
